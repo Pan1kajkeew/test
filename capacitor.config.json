@@ -1,0 +1,6 @@
+{
+  "appId": "com.checklist.x5",
+  "appName": "EquipmentChecklist",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
